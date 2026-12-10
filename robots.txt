@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /painel/
+
+Sitemap: https://m2mmanasmag.com.br/sitemap.xml
